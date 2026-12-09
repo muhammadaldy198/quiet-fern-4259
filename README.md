@@ -27,3 +27,5 @@ Asserts the gate (UTF-8, one line, 1-200 chars, not whitespace-only), determinis
 
 Cutting register, deadpan delivery: the phone stops witnessing the owner's cowardice and ends it; the brother's one-word reply is the verdict. Pivot word last, nothing after it.
 
+
+One clear idea: the phone ends the cowardice its owner kept drafting.
